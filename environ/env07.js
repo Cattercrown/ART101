@@ -9,7 +9,7 @@ function askPokemon(correctPokemon) {
     let userGuess = prompt("Guess the Pokémon!");
 
     if (userGuess && userGuess.toLowerCase() == correctPokemon.toLowerCase()) {
-        let imageUrl = "https://pokestats.gg";
+        let imageUrl = "https://assets.pokestats.gg/pokeapi/v1/pokemon/versions/generation-v/black-white/animated/358.gif";
 
         $("#output").html(`
             <p>You got it! It's ${correctPokemon}!</p>
