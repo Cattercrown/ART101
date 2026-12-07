@@ -43,3 +43,43 @@ function askPokemon(correctPokemon) {
 $("#good-button").click(function () {
     askPokemon("Chimecho");
 });
+
+$(".pokemon-card").hover(
+    function () {
+        $(this).find(".pokeball").animate({
+            left: "-120px",
+            opacity: 0
+        }, 400);
+    },
+    function () {
+        $(this).find(".pokeball").animate({
+            left: "0px",
+            opacity: 1
+        }, 400);
+    }
+);
+
+$("#jirachi-img").click(function () {
+    $(this).toggleClass("shiny-jirachi");
+
+    if ($(this).attr("src") == "jirachi-black-white-animated.gif") {
+        $(this).attr("src", "jirachi-black-white-shiny-animated.gif");
+             $(this).siblings(".shiny-textbox").show();
+    } else {
+        $(this).attr("src", "jirachi-black-white-animated.gif");
+         $(this).siblings(".shiny-textbox").hide();
+    }
+});
+
+$("#mew-img").click(function () {
+    $(this).toggleClass("shiny-mew");
+
+    if ($(this).attr("src") == "mew-black-white-animated.gif") {
+        $(this).attr("src", "mew-black-white-shiny-animated.gif");
+        $(this).siblings(".shiny-textbox").show();
+    } else {
+        $(this).attr("src", "mew-black-white-animated.gif");
+        $(this).siblings(".shiny-textbox").hide();
+    }
+});
+
